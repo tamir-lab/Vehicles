@@ -1,12 +1,21 @@
 package com.pluralsight;
 
 public class Vehicle {
-    protected String model;
-    protected String color;
-    protected int topSpeed;
-    protected int fuelCapacity;
-    protected int numberOfPassengers;
-    protected int cargoCapacity;
+    private String model;
+    private String color;
+    private int topSpeed;
+    private int fuelCapacity;
+    private int numberOfPassengers;
+    private int cargoCapacity;
+
+    public Vehicle(String model, String color, int topSpeed, int fuelCapacity, int numberOfPassengers, int cargoCapacity) {
+        this.model = model;
+        this.color = color;
+        this.topSpeed = topSpeed;
+        this.fuelCapacity = fuelCapacity;
+        this.numberOfPassengers = numberOfPassengers;
+        this.cargoCapacity = cargoCapacity;
+    }
 
     public String getModel() {
         return model;
@@ -57,15 +66,19 @@ public class Vehicle {
     }
 
     public void startEngine() {
-        System.out.println("Engine is started");
+        System.out.println("Engine started.");
     }
+
     public void stopEngine() {
-        System.out.println("Engine is stopped");
+        System.out.println("Engine stopped.");
     }
+
     public void accelerate() {
-        System.out.println("Vehicle is accelerating");
+        System.out.println("Vehicle accelerated.");
     }
+
     public void brake() {
-        System.out.println("Vehicle is braking");
+        System.out.println("Brakes applied.");
     }
+
 }
